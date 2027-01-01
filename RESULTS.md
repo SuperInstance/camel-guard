@@ -3,7 +3,7 @@
 Date: 2027-01-01. Scope: packaging and metadata only. Library, tests, and
 README are byte-identical to published 0.1.0. PRE-REGISTRATION sha256
 `214cdcbf5e7caaaa538bd976e55e06f99202ce807189580b8ad873421f67a5f6`.
-No new kills. Nothing published.
+No new kills. Nothing published in that packaging session. Subsequently published on crates.io (max 0.1.1 at this prose correction).
 
 ## What changed
 
