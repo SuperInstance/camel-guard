@@ -298,7 +298,7 @@ pub fn convert_fixtures() -> FixtureOutcome {
         triggers_lost: 0,
         action_names: 0,
     };
-    let directory = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../fixtures/valid");
+    let directory = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/valid");
     let mut paths: Vec<std::path::PathBuf> = match fs::read_dir(&directory) {
         Ok(entries) => entries
             .filter_map(|entry| entry.ok().map(|entry| entry.path()))

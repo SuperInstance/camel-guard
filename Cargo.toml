@@ -13,14 +13,17 @@
 edition = "2021"
 rust-version = "1.70"
 name = "camel-guard"
-version = "0.1.0"
+version = "0.1.1"
 build = false
+exclude = ["target"]
 autolib = false
 autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
 description = "camel/guard@0: tear-free guard state (single packed 64-bit word with a computed receipt tag, plus a seqlock snapshot for wider guard state) and an explicit T-minus trigger table that retains every (move, action, lead) row. no_std, zero runtime dependencies, forbid(unsafe_code), no floating point."
+homepage = "https://crates.io/crates/camel-guard"
+documentation = "https://docs.rs/camel-guard"
 readme = "README.md"
 keywords = [
     "cad",
