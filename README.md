@@ -21,3 +21,7 @@ multi-writer convergence, wait-freedom of the seqlock.
 
 Evidence: `camel/results/p5-guard.json`, `camel/results/p5-guard.md`,
 `camel/RESULTS-P5.md`.
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
